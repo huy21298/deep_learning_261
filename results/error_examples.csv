@@ -1,0 +1,21 @@
+text,rating,label,baseline,proposed,kind
+Nấu bị cháy có được bảo hành k ak,3,1,2,1,fixed
+Lỗi có cơm cháy dưới đáy nồi,3,1,0,1,fixed
+Mình đang dùng và hiện tại đang bị lỗi ở chế độ nấu thường. Chuẩn bị đưa đi bảo hành,3,1,2,1,fixed
+Dễ bị sượng cơm,3,1,0,1,fixed
+Cơm ko được ngon,3,1,0,1,fixed
+Mình không biết sử dụng hoặc do bếp lỗi. Mình cần nhân viên hỗ trợ,3,1,2,1,fixed
+Mua về sử dụng được 2 lần mà lần nào cũng nóng được khoảng 5 xong tắt hẳn điện tầm hơn 20 sau mới nóng lại là sản phẩm bị sao vậy ạ Cơ chế sử dụng như nào Chứ thèm ăn mà ngồi đợi kiểu này tức no luôn,3,1,0,1,fixed
+Lộ.nuong.rat.lau.chin.toi.muon.doi.cai.khac.duoc.khong,3,1,2,1,fixed
+Rá nướng quá thưa ko để được thực phẩm thái nhỏ máng hứng dầu mỡ ở đáy quá cạn khi nướng dầu mỡ chảy ra ngoài,3,1,1,0,broken
+Pin em này thực sự là thua mấy em rẻ tiền luôn. Trai nhanh lắm. Dc 1 năm là xuống chỉ dùng dc 1h là phải sạc.,3,1,1,0,broken
+"Ngoài cái thiết kế đẹp, tạo được điểm nhấn so với số đông + rất mỏng nhẹ ra thì con này chẳng còn được cái gì cả. Độ mượt mà cũng như trải nghiệm người dùng chỉ xứng ở tầm máy 67 triệu.",3,1,1,0,broken
+Bình bằng nhựa cứng. Rơi là bị nứt ngay,3,1,1,0,broken
+"Mọi thứ khá ổn, có lỗi nhỏ bên mạn phải",3,1,2,2,both_wrong
+Nâu cơm ko ngon lắm lỏi nồi rất mỏng,3,1,0,0,both_wrong
+Nồi cơm bị cháy. Help,3,1,0,0,both_wrong
+Ruột nồi mong cơm bị cháy day noi,3,1,0,0,both_wrong
+Nấu xong để chế độ hâm lại có cơm cháy và khô nên ăn không ngon,3,1,0,0,both_wrong
+Lòng nồi rất tệ dùng được 6 tháng tróc lốp chống dính. Đem tới bh thì 15 ngày đành đổi nồi đã qua sử dụng về dùng. Còn nv thu ngân với quản lý tiếp khách quá kém,3,1,0,0,both_wrong
+CÁC BẠN NẤU CÓ NGHE TIẾNG KÊU TÁCH TÁCH KHÔNG CÁC BẠN,3,1,2,2,both_wrong
+"Nước đọng nhiều. Cơm để trong nồi nhanh thiu dù ở chế độ giữ ấm. Cơm nấu cũng ko ngon, hỗ trợ giùm nhà mình...",3,1,0,0,both_wrong
